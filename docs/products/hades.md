@@ -56,7 +56,7 @@ The Hades Edition is tailored for database administrators and data professionals
         <div class="text">
             <h2>Import/Export</h2>
             <p>Off-line data migration up to 1GB, is provided for all the supported databases. 
-            The relational database tables are transfered in CSV format, while the No-SQL collections in JSON format.
+            The relational database tables are transferred in CSV format, while the No-SQL collections in JSON format.
             There is a topology file also provided for each schema, which shows the proper order for import to the target database.
             </p>
         </div>
