@@ -7,7 +7,7 @@ layout: home
 hero:
   name: Helios Edition
   text: Coding
-  tagline: The Helios Edition is tailored for enterprise Java and JavaScript/TypeScript development, providing a powerful set of features to accelerate your development workflow
+  tagline: The Helios Edition is tailored for enterprise Java development, providing a powerful set of features to accelerate your development workflow
   image:
       src: /images/products/helios.svg
 ---
@@ -24,15 +24,15 @@ hero:
 
 With a focus on server-side RESTful services authoring, pattern-based user interface generation, role-based security, and comprehensive testing and monitoring capabilities, Helios Edition equips developers with the tools they need to build robust and scalable applications with ease.
 
-The Helios Edition includes all necessary features for developing with the <a href="/documentation/platform/sdk/" target="_blank">Enterprise Java and JavaScript/TypeScript APIs</a>.
+The Helios Edition includes all necessary features for developing with the <a href="/documentation/platform/sdk/" target="_blank">Enterprise Java API</a>.
 
-### End-to-End Java and JavaScript Development:
+### End-to-End Java Development:
 
-The Helios Edition provides a comprehensive suite of tools for end-to-end development in Java, JavaScript, or TypeScript, empowering developers to build, test, deploy, and monitor enterprise-grade applications in the language of their choice. Whether you're developing server-side APIs, user interfaces, or complex business logic, Helios Edition offers the flexibility and scalability you need to succeed.
+The Helios Edition provides a comprehensive suite of tools for end-to-end development in Java, empowering developers to build, test, deploy, and monitor enterprise-grade applications in the browser, against the running system. Whether you're developing server-side APIs, user interfaces, or complex business logic, Helios Edition offers the flexibility and scalability you need to succeed.
 
 ### Who Is It For?
 
-The Helios Edition is designed for enterprises and development teams focused on Java and JavaScript/TypeScript development. Whether you're building modern web applications, microservices, or API-driven solutions, Helios Edition provides the capabilities and tools to support your development efforts and drive business success.
+The Helios Edition is designed for enterprises and development teams focused on Java development. Whether you're building modern web applications, microservices, or API-driven solutions, Helios Edition provides the capabilities and tools to support your development efforts and drive business success.
 
 ### Key Features:
 
@@ -40,15 +40,13 @@ The Helios Edition is designed for enterprises and development teams focused on 
 <section>
     <div class="container flex">
         <div class="text">
-            <h2>Enterprise Java and JavaScript/TypeScript Development</h2>
-            <p>Java development is a first-class citizen: write Spring-style components, REST controllers, 
-            job and message handlers in plain Java, compiled and wired live by the in-system Java engine — 
-            no external build or redeploy cycle. The JavaScript Engine included is based on the 
-            <a href="https://www.graalvm.org/latest/reference-manual/js/" target="_blank">GraalVM JavaScript</a> 
-            implementation. It supports also the synchronous programming model in contracts to 
-            Node.js which makes it very easy to learn and use. The latest ECMA specification 
-            is supported as well as the Common.js one for compatibility reasons. 
-            The <a href="/documentation/platform/sdk/" target="_blank">Enterprise API</a> is fully supported in this package for both Java and JavaScript/TypeScript.</p>
+            <h2>Enterprise Java Development</h2>
+            <p>Write Spring-style components, REST controllers, entities with their repositories,
+            scheduled jobs, message listeners and websockets in plain Java. The in-system Java engine
+            compiles and wires them live on publish, with no external build or redeploy cycle.
+            The editor offers code completion and diagnostics from the Java language server, and
+            compile and wiring errors appear in the Problems view.
+            The <a href="/documentation/platform/sdk/" target="_blank">Enterprise Java API</a> is fully supported in this package.</p>
         </div>
         <div class="image">
             <img src="/images/features/js-editor.png" alt="Screenshot" class="img-preview" />
@@ -60,8 +58,8 @@ The Helios Edition is designed for enterprises and development teams focused on 
     <div class="container flex">
         <div class="text">
             <h2>Debugger</h2>
-            <p>The Debugger enables you to monitor the execution of your code, stop it, 
-            restart it or set breakpoints, and change values in memory.</p>
+            <p>The Java Debugger enables you to set breakpoints in your Java code, step through it
+            and inspect the values in memory, on the running system.</p>
         </div>
         <div class="image">
             <img src="/images/features/debugger-perspective.png" alt="Screenshot" class="img-preview" />
@@ -112,15 +110,15 @@ The Helios Edition is designed for enterprises and development teams focused on 
 </section>
 </div>
 
-* Multiple databases support
-* Database structure browser
-* Data export and migration in CSV/JSON
-* Result sets data viewer
-* SQL editor with smart auto-completion and syntax highlighting
-* NoSQL databases support for MongoDB compliant databases
-* Data anonymization
-* Data masking
-* Administrative databases interface
+* REST controllers with OpenAPI descriptions and a Swagger browser
+* Entities and repositories with live persistence
+* Scheduled jobs, message listeners and websockets
+* Dependency injection of components
+* Java language server: completion and diagnostics in the editor
+* Java debugger
+* Git integration
+* Database perspective with SQL console
+* Terminal over HTTP(S)
 * User/role-based security model
 * Modular architecture and allows to extend with own plugins
 * Adapted to Kubernetes infrastructure
@@ -129,12 +127,11 @@ The Helios Edition is designed for enterprises and development teams focused on 
 
 <br>
 
-With the Helios Edition of the <b>codbex</b> platform, you can elevate your enterprise Java and JavaScript development to new heights. From server-side RESTful services authoring to role-based security and comprehensive testing and monitoring, Helios Edition equips developers with the tools they need to build robust, scalable, and secure applications. Empower your teams, accelerate development cycles, and drive innovation with Helios Edition from <b>codbex</b>.
+With the Helios Edition of the <b>codbex</b> platform, you can elevate your enterprise Java development to new heights. From server-side RESTful services authoring to role-based security and comprehensive testing and monitoring, Helios Edition equips developers with the tools they need to build robust, scalable, and secure applications. Empower your teams, accelerate development cycles, and drive innovation with Helios Edition from <b>codbex</b>.
 
 Support depends on the plan you selected from [pricing](/pricing/).
 
 ### References
 
-* [Ultimate Cloud IDE for JavaScript and TypeScript](/marketing/2023/09/26/helios-ultimate-cloud-ide-for-javascript-and-typescript)
 * [Snowflake and Helios - A Harmonious Tale of Data and Development](/technology/2024/04/03/snowflake-and-helios)
 * [Deploy codbex products on Snowflake](/technology/2024/09/11/deploy-codbex-products-on-snowflake)

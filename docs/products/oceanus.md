@@ -39,7 +39,7 @@ The Oceanus Edition is ideal for organizations and teams looking to streamline t
     <div class="container flex">
         <div class="text">
             <h2>Document Management</h2>
-            <p>Documents Browser can be used to structure the content to follow an organizationl or projects structure. Document Viewer is a quick preview of the selected document.</p>
+            <p>Documents Browser can be used to structure the content to follow an organizational or projects structure. Document Viewer is a quick preview of the selected document.</p>
         </div>
         <div class="image">
             <img src="/images/features/documents-perspective.png" alt="Screenshot" class="img-preview" />
@@ -50,7 +50,7 @@ The Oceanus Edition is ideal for organizations and teams looking to streamline t
     <div class="container flex">
         <div class="text">
             <h2>Import and Export</h2>
-            <p>Import and Export of files via drag & drop or simple selection from/to your local file system is also supported. ZIP compressed files can be uploded either as they are or with option to be decompressed and populated with theirs folder structure.</p>
+            <p>Import and Export of files via drag & drop or simple selection from/to your local file system is also supported. ZIP compressed files can be uploaded either as they are or with option to be decompressed and populated with their folder structure.</p>
         </div>
         <div class="image">
             <img src="/images/features/documents-zip.png" alt="Screenshot" class="img-preview" />

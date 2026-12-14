@@ -22,7 +22,7 @@ hero:
 
 </div>
 
-With a focus on Entity Data Modelling and Form Design, Rhea Edition empowers users to design domain models and custom forms with ease. Additionally, Rhea Edition includes robust Java and JavaScript/TypeScript development features from the Helios Edition, providing a unified platform for modelling and application development.
+With a focus on Intent Driven development, Entity Data Modelling and Form Design, Rhea Edition empowers users to describe applications, design domain models and custom forms with ease. The generated applications run on a single stack: a Harmonia user interface on a Java backend. Additionally, Rhea Edition includes the Java development features of the Helios Edition, providing a unified platform for modelling and application development.
 
 **Model-Driven Architecture (MDA)**:
    Rhea Edition supports Model-Driven Architecture (MDA) principles, enabling users to design application models and generate code with templates, streamlining the development process and ensuring consistency.
@@ -33,12 +33,15 @@ With a focus on Entity Data Modelling and Form Design, Rhea Edition empowers use
 **Form Designer**:
    Develop custom forms for your applications with the Form Designer, enabling users to create intuitive user interfaces that integrate seamlessly with generated applications as extensions or User Tasks for BPMN processes.
 
-**Java and JavaScript Development**:
-   Building on the Java and JavaScript/TypeScript development features of the Helios Edition, Rhea Edition offers a seamless experience for developing frontend and backend applications, ensuring flexibility and scalability in application development.
+**Intent Driven Development**:
+   Describe the whole application - entities, processes, roles, reports and print-outs - in one `app.intent` file, with the Intent Editor or in a conversation with the Builder, and generate the models and the application from it.
+
+**Java Development**:
+   Building on the Java development features of the Helios Edition, Rhea Edition lets you extend the generated applications with your own Java code where the model ends.
 
 ### Who Is It For?
 
-The Rhea Edition is designed for organizations and development teams seeking a comprehensive solution for modelling techniques and JavaScript development. Whether you're designing domain models, creating custom forms, or building custom applications, Rhea Edition provides the tools and capabilities to support your needs.
+The Rhea Edition is designed for organizations and development teams seeking a comprehensive solution for modelling techniques and Java development. Whether you're designing domain models, creating custom forms, or building custom applications, Rhea Edition provides the tools and capabilities to support your needs.
 
 ### Key Features:
 
@@ -78,12 +81,11 @@ The Rhea Edition is designed for organizations and development teams seeking a c
 <section>
     <div class="container flex">
         <div class="text">
-            <h2>Enterprise JavaScript Development</h2>
-            <p>JavaScript Engine included is based on the <a href="https://www.graalvm.org/latest/reference-manual/js/" target="_blank">GraalVM JavaScript</a> 
-            implementation. It supports also the synchronous programming model in contracts to 
-            Node.js which makes it very easy to learn and use. The latest ECMA specification 
-            is supported as well as the Common.js one for compatibility reasons. 
-            The <a href="/documentation/platform/sdk/" target="_blank">JavaScript Enterprise API</a> is fully supported in this package.</p>
+            <h2>Enterprise Java Development</h2>
+            <p>Write Spring-style components, REST controllers, entities with their repositories,
+            scheduled jobs and message listeners in plain Java. The in-system Java engine compiles
+            and wires them live on publish, with no external build or redeploy cycle.
+            The <a href="/documentation/platform/sdk/" target="_blank">Enterprise Java API</a> is fully supported in this package.</p>
         </div>
         <div class="image">
             <img src="/images/features/js-editor.png" alt="Screenshot" class="img-preview" />
@@ -95,8 +97,8 @@ The Rhea Edition is designed for organizations and development teams seeking a c
     <div class="container flex">
         <div class="text">
             <h2>Debugger</h2>
-            <p>The Debugger enables you to monitor the execution of your code, stop it, 
-            restart it or set breakpoints, and change values in memory.</p>
+            <p>The Java Debugger enables you to set breakpoints in your Java code, step through it
+            and inspect the values in memory, on the running system.</p>
         </div>
         <div class="image">
             <img src="/images/features/debugger-perspective.png" alt="Screenshot" class="img-preview" />
@@ -155,7 +157,7 @@ The Rhea Edition is designed for organizations and development teams seeking a c
 
 <br>
 
-With the Rhea Edition of the <b>codbex</b> platform, you can transform your modelling techniques and JavaScript development with confidence. From designing domain models and custom forms to building frontend and backend applications with JavaScript, Rhea Edition offers a comprehensive solution for driving innovation and accelerating digital transformation in your organization.
+With the Rhea Edition of the <b>codbex</b> platform, you can transform your modelling techniques and Java development with confidence. From describing applications and designing domain models and custom forms to extending them with Java, Rhea Edition offers a comprehensive solution for driving innovation and accelerating digital transformation in your organization.
 
 Support depends on the plan you selected from [pricing](/pricing/).
 

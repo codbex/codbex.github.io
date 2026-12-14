@@ -22,7 +22,7 @@ hero:
 
 </div>
 
-The Hyperion Edition seamlessly integrates BPM capabilities with robust JavaScript development features, providing a comprehensive solution for optimizing business processes and accelerating application development.
+The Hyperion Edition seamlessly integrates BPM capabilities with robust Java development features, providing a comprehensive solution for optimizing business processes and accelerating application development.
 
 ### BPM Features:
 
@@ -31,15 +31,15 @@ The Hyperion Edition seamlessly integrates BPM capabilities with robust JavaScri
 - **Process Monitoring**: Monitor process performance and track key metrics in real-time, enabling continuous improvement and optimization.
 - **Process Optimization**: Identify bottlenecks and inefficiencies in your business processes, enabling data-driven decision-making and process optimization.
 
-### JavaScript Development Features:
+### Java Development Features:
 
-- **Server-Side Development**: Develop server-side applications using JavaScript, leveraging  <a href="/documentation/platform/sdk/" target="_blank">Enterprise JavaScript/TypeScript API</a> for backend development.
-- **Client-Side Development**: Build dynamic and interactive user interfaces with JavaScript frameworks like Angular, React, and Vue.js.
-- **Integration Capabilities**: Seamlessly integrate BPM processes with JavaScript applications, enabling seamless data exchange and workflow automation.
+- **Service Tasks in Java**: Implement the automated steps of a process as Java delegates, using the <a href="/documentation/platform/sdk/" target="_blank">Enterprise Java API</a>.
+- **Server-Side Development**: Write REST controllers, entities, jobs and listeners in plain Java, compiled and wired live on publish.
+- **Integration Capabilities**: Start processes, complete user tasks and read process variables from your Java services, enabling seamless data exchange and workflow automation.
 
 ### Who Is It For?
 
-The Hyperion Edition is designed for organizations and development teams seeking a comprehensive solution for BPM and JavaScript development. Whether you're optimizing business processes, building custom applications, or integrating BPM capabilities with existing systems, Hyperion Edition provides the tools and capabilities to support your needs.
+The Hyperion Edition is designed for organizations and development teams seeking a comprehensive solution for BPM and Java development. Whether you're optimizing business processes, building custom applications, or integrating BPM capabilities with existing systems, Hyperion Edition provides the tools and capabilities to support your needs.
 
 ### Key Features:
 
@@ -59,12 +59,11 @@ The Hyperion Edition is designed for organizations and development teams seeking
 <section>
     <div class="container flex">
         <div class="text">
-            <h2>Enterprise JavaScript Development</h2>
-            <p>JavaScript Engine included is based on the <a href="https://www.graalvm.org/latest/reference-manual/js/" target="_blank">GraalVM JavaScript</a> 
-            implementation. It supports also the synchronous programming model in contracts to 
-            Node.js which makes it very easy to learn and use. The latest ECMA specification 
-            is supported as well as the Common.js one for compatibility reasons. 
-            The <a href="/documentation/platform/sdk/" target="_blank">JavaScript Enterprise API</a> is fully supported in this package.</p>
+            <h2>Enterprise Java Development</h2>
+            <p>Write Spring-style components, REST controllers, entities with their repositories,
+            scheduled jobs and message listeners in plain Java. The in-system Java engine compiles
+            and wires them live on publish, with no external build or redeploy cycle.
+            The <a href="/documentation/platform/sdk/" target="_blank">Enterprise Java API</a> is fully supported in this package.</p>
         </div>
         <div class="image">
             <img src="/images/features/js-editor.png" alt="Screenshot" class="img-preview" />
@@ -76,8 +75,8 @@ The Hyperion Edition is designed for organizations and development teams seeking
     <div class="container flex">
         <div class="text">
             <h2>Debugger</h2>
-            <p>The Debugger enables you to monitor the execution of your code, stop it, 
-            restart it or set breakpoints, and change values in memory.</p>
+            <p>The Java Debugger enables you to set breakpoints in your Java code, step through it
+            and inspect the values in memory, on the running system.</p>
         </div>
         <div class="image">
             <img src="/images/features/debugger-perspective.png" alt="Screenshot" class="img-preview" />
@@ -136,7 +135,7 @@ The Hyperion Edition is designed for organizations and development teams seeking
 
 <br>
 
-With the Hyperion Edition of the <b>codbex</b> platform, you can power your business processes management and JavaScript development with confidence. From BPMN compliance and Flowable engine integration to robust JavaScript development features, Hyperion Edition offers a comprehensive solution for accelerating digital transformation and driving innovation in your organization.
+With the Hyperion Edition of the <b>codbex</b> platform, you can power your business processes management and Java development with confidence. From BPMN compliance and Flowable engine integration to robust Java development features, Hyperion Edition offers a comprehensive solution for accelerating digital transformation and driving innovation in your organization.
 
 Support depends on the plan you selected from [pricing](/pricing/).
 

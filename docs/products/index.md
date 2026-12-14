@@ -16,7 +16,7 @@ features:
     icon:
       src: /images/products/atlas.svg
   - title: Helios
-    details: "Java and JavaScript/TypeScript development for Enterprise API: Enterprise Java and JavaScript APIs, User Interfaces, Debugger, Git, Themes, Databases, Jobs, Message Listeners, Websockets, Security, Extensions"
+    details: "Java development for Enterprise API: Enterprise Java API, User Interfaces, Java Debugger, Git, Themes, Databases, Jobs, Message Listeners, Websockets, Security, Extensions"
     link: /products/helios
     linkText: Learn more
     icon:
@@ -72,9 +72,10 @@ features:
 
 | Feature                           | Atlas | Helios | Hades | Oceanus | Hyperion | Iapetus | Rhea | Kronos | Phoebe |
 |-----------------------------------|-------|--------|-------|---------|----------|---------|------|--------|--------|
-| Engine JavaScript                 | ✔     | ✔      | ✔     | ✔       | ✔        | ✔       | ✔    | ➕      | ✔     |
-| Engine TypeScript                 | ✔     | ✔      | ✔     | ✔       | ✔        | ✔       | ✔    | ✔      | ✔     |
+| Engine JavaScript                 | ✔     |        | ✔     | ✔       | ✔        | ✔       | ✔    | ➕      | ✔     |
+| Engine TypeScript                 | ✔     |        | ✔     | ✔       | ✔        | ✔       | ✔    | ✔      | ✔     |
 | Engine Python                     | ✔     |        |       |         |          |         |      | ✔      | ✔     |
+| Engine Java                       | ✔     | ✔      |       |         | ✔        | ✔       | ✔    |        |       |
 | Engine Web Content                | ✔     | ✔      | ✔     | ✔       | ✔        | ✔       | ✔    | ✔      | ✔     |
 | Engine Command                    | ✔     | ✔      |       |         | ✔        | ✔       | ✔    |        | ✔     |
 | Engine Jobs                       | ✔     | ✔      |       |         | ✔        | ✔       | ✔    | ➕     | ✔     |
@@ -85,7 +86,7 @@ features:
 | Engine Template                   | ✔     | ✔      |       |         | ✔        | ✔       | ✔    |        |       |
 | Engine Template Mustache          | ✔     | ✔      |       |         | ✔        | ✔       | ✔    |        |       |
 | Engine Template Velocity          | ✔     | ✔      |       |         | ✔        | ✔       | ✔    |        |       |
-| Engine Template JavaScript        | ✔     | ✔      |       |         | ✔        | ✔       | ✔    |        |       |
+| Engine Template JavaScript        | ✔     |        |       |         | ✔        | ✔       | ✔    |        |       |
 | Engine Websockets                 | ✔     | ✔      |       |         | ✔        | ✔       | ✔    |        | ✔     |
 | Engine Markdown                   | ✔     | ✔      |       |         |          |         | ✔    |        | ✔     |
 | Engine Confluence                 | ✔     | ✔      |       |         |          |         | ✔    |        | ✔     |
@@ -96,14 +97,15 @@ features:
 | Engine CMS Internal               | ✔     |        |       | ✔       |          |         |      |        |       |
 | Engine CMS S3                     | ✔     |        |       | ✔       |          |         |      |        |       |
 | Engine Airflow                    |       |        |       |         |          |         |      |        | ✔     |
-| API for JavaScript and TypeScript | ✔     | ✔      | ✔     | ✔       | ✔        | ✔       | ✔    | ➕      | ✔     |
+| API for JavaScript and TypeScript | ✔     |        | ✔     | ✔       | ✔        | ✔       | ✔    | ➕      | ✔     |
 | Tooling BPM                       | ✔     |        |       |         |          |         |      | ✔      |       |
 | Tooling CSV and CSVIM             | ✔     | ✔      |       | ✔       | ✔        | ✔       | ✔    | ✔      | ✔     |
 | Tooling Data Structures           | ✔     | ✔      |       |         |          |         | ✔    | ➕      | ✔     |
 | Tooling Database                  | ✔     | ✔      | ✔     |         | ✔        | ✔       | ✔    | ✔      | ✔     |
 | Tooling Data Import and Export    | ✔     | ✔      | ✔     |         | ✔        | ✔       |      | ✔      | ✔     |
 | Tooling Data Anonymization        | ✔     | ✔      | ✔     |         | ✔        | ✔       | ✔    | ✔      | ✔     |
-| Tooling Debugger for JavaScript   | ✔     | ✔      |       |         | ✔        | ✔       | ✔    | ✔      |       |
+| Tooling Debugger for JavaScript   | ✔     |        |       |         | ✔        | ✔       | ✔    | ✔      |       |
+| Tooling Java Language Server and Debugger | ✔ | ✔ |    |         | ✔        | ✔       | ✔    |        |       |
 | Tooling Documents Management      | ✔     |        |       | ✔       |          |         |      |        |       |
 | Tooling Entities Modeling         | ✔     | ✔      |       | ✔       | ✔        | ✔       | ✔    | ✔      |       |
 | Tooling Intent Modeling           | ✔     |        |       |         |          |         | ✔    |        |       |

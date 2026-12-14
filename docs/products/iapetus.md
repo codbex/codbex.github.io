@@ -22,7 +22,7 @@ hero:
 
 </div>
 
-The Iapetus Edition provides all the necessary features to streamline your integration processes. Additionally, Iapetus Edition includes robust Java and JavaScript/TypeScript development features from the Helios Edition, offering a unified platform for building and managing integrations and applications.
+The Iapetus Edition provides all the necessary features to streamline your integration processes. Additionally, Iapetus Edition includes the Java development features of the Helios Edition, offering a unified platform for building and managing integrations and applications.
 
 ### Integration Management Features:
 
@@ -30,15 +30,15 @@ The Iapetus Edition provides all the necessary features to streamline your integ
 - **ETL Processes**: Design and execute ETL processes to extract, transform, and load data from various sources, enabling seamless data integration and synchronization.
 - **Enterprise Integration Patterns**: Implement a variety of enterprise integration patterns to address diverse integration scenarios, ensuring compatibility and interoperability across systems.
 
-### JavaScript Development Features:
+### Java Development Features:
 
-- **Server-Side Development**: Develop server-side applications using JavaScript, leveraging Node.js and other frameworks for backend development.
-- **Client-Side Development**: Build dynamic and interactive user interfaces with JavaScript frameworks like Angular, React, and Vue.js.
-- **Integration Capabilities**: Seamlessly integrate JavaScript applications with integration processes, enabling data exchange and workflow automation.
+- **Java Steps in Routes**: Call your own Java components from an integration flow to transform, enrich or validate the messages.
+- **Server-Side Development**: Write REST controllers, entities, jobs and listeners in plain Java, compiled and wired live on publish.
+- **Integration Capabilities**: Trigger integration flows from your Java services and store their results through your entities, enabling data exchange and workflow automation.
 
 ### Who Is It For?
 
-The Iapetus Edition is designed for organizations and development teams seeking a comprehensive solution for Service Integrations Management and JavaScript development. Whether you're integrating systems, automating business processes, or building custom applications, Iapetus Edition provides the tools and capabilities to support your needs.
+The Iapetus Edition is designed for organizations and development teams seeking a comprehensive solution for Service Integrations Management and Java development. Whether you're integrating systems, automating business processes, or building custom applications, Iapetus Edition provides the tools and capabilities to support your needs.
 
 ### Key Features:
 
@@ -70,12 +70,11 @@ The Iapetus Edition is designed for organizations and development teams seeking 
 <section>
     <div class="container flex">
         <div class="text">
-            <h2>Enterprise JavaScript Development</h2>
-            <p>JavaScript Engine included is based on the <a href="https://www.graalvm.org/latest/reference-manual/js/" target="_blank">GraalVM JavaScript</a> 
-            implementation. It supports also the synchronous programming model in contracts to 
-            Node.js which makes it very easy to learn and use. The latest ECMA specification 
-            is supported as well as the Common.js one for compatibility reasons. 
-            The <a href="/documentation/platform/sdk/" target="_blank">JavaScript Enterprise API</a> is fully supported in this package.</p>
+            <h2>Enterprise Java Development</h2>
+            <p>Write Spring-style components, REST controllers, entities with their repositories,
+            scheduled jobs and message listeners in plain Java. The in-system Java engine compiles
+            and wires them live on publish, with no external build or redeploy cycle.
+            The <a href="/documentation/platform/sdk/" target="_blank">Enterprise Java API</a> is fully supported in this package.</p>
         </div>
         <div class="image">
             <img src="/images/features/js-editor.png" alt="Screenshot" class="img-preview" />
@@ -87,8 +86,8 @@ The Iapetus Edition is designed for organizations and development teams seeking 
     <div class="container flex">
         <div class="text">
             <h2>Debugger</h2>
-            <p>The Debugger enables you to monitor the execution of your code, stop it, 
-            restart it or set breakpoints, and change values in memory.</p>
+            <p>The Java Debugger enables you to set breakpoints in your Java code, step through it
+            and inspect the values in memory, on the running system.</p>
         </div>
         <div class="image">
             <img src="/images/features/debugger-perspective.png" alt="Screenshot" class="img-preview" />
@@ -147,7 +146,7 @@ The Iapetus Edition is designed for organizations and development teams seeking 
 
 <br>
 
-With the Iapetus Edition of the <b>codbex</b> platform, you can elevate your service integrations and JavaScript development with confidence. From managing ETL processes and enterprise integration patterns to building frontend and backend applications with JavaScript, Iapetus Edition offers a comprehensive solution for driving innovation and accelerating digital transformation in your organization.
+With the Iapetus Edition of the <b>codbex</b> platform, you can elevate your service integrations and Java development with confidence. From managing ETL processes and enterprise integration patterns to building backend services in Java, Iapetus Edition offers a comprehensive solution for driving innovation and accelerating digital transformation in your organization.
 
 Support depends on the plan you selected from [pricing](/pricing/).
 
