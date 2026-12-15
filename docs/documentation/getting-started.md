@@ -63,7 +63,7 @@ Once you have a running __codbex__ instance, you can start with your project:
 The file already contains a `Hello World` service implementation. As it's not specified otherwise, the service can be executed by performing any of the following HTTP methods: `GET`, `POST`, `PUT`, `DELETE` and `PATCH`.
 :::
 
-- Click on the **Publish All** button from the toolbar:
+- Click on the **Publish All** button from the toolbar (a file is published when you save it, so this is needed only for projects that arrived another way, as described [below](#create-and-publish-a-project-from-a-template)):
 
     ![Publish Project](images/getting-started/publish-project.png)
 
@@ -74,6 +74,20 @@ The file already contains a `Hello World` service implementation. As it's not sp
 ::: tip Note
 The **JavaScript Service** is published and available at the `http://localhost/services/js/hello-world/hello-service.mjs`URL. It can be accessed in a separate browser tab, consumed by a third-party application or API tools like `Postman` or `cURL`.
 :::
+
+### Create and publish a project from a template
+
+<!-- Video embed for this section goes here once the video is published. -->
+
+Let's create a project from a template, publish it, and see it running. All of it in the browser.
+
+1. From the home page, open the **Workbench**.
+1. The `Welcome` page offers templates. Choose **Hello World**, a small Java service.
+1. Enter `hello` for the name of the project and `Hello` for the name of the Java class. Then click **Create**.
+1. The project is now in the `Projects` view. Open its folder, and then the Java file `Hello.java`. It is a controller with one method, which returns a greeting.
+1. A project made from a template is published right away. Select the Java file and open the `Preview` view. It calls the service at `/services/java/hello/hello/Hello`, and there is the greeting.
+1. Change the greeting and save. Saving publishes the file. Reload the `Preview`: the new answer is live, with no build and no restart.
+1. **Publish all** does the same for every project in the workspace. Use it after you import projects, or pull them from Git.
 
 ## Explore the Tooling
 
