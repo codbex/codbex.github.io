@@ -2,6 +2,18 @@
 
 The Operations perspective provides tools and views for inspecting and managing the runtime aspects of deployed application content in the system registry. It offers insights into various operational aspects such as published application content, configurations, loggers, extension points, extensions, deployed artefacts, and their state.
 
+## Change a configuration value and the theme
+
+<iframe width="100%" height="450" src="https://www.youtube.com/embed/o3PPq6YGGTE" frameborder="0" allowfullscreen></iframe>
+
+How is a **codbex** product configured? And how do you make it look the way you like?
+
+1. A product is configured with environment variables, set where the container is started. For example, an instance started with `DIRIGIBLE_BRANDING_NAME="Atlas Dev"` is named `Atlas Dev` in the top bar.
+1. To see every setting, open the **Operations** perspective, and there the `Configurations` view.
+1. The settings are in groups. Open **Branding & Theme**. Each row shows the value in effect, and its source. The name comes from the environment, while the logo next to it (`DIRIGIBLE_BRANDING_LOGO`) comes from the product itself.
+1. The theme is your own choice. Open **Settings**, at the bottom of the perspective bar, and pick one, for example **Classic Dark**.
+1. Go back to the **Workbench**. Every perspective now uses the theme you chose.
+
 ## Views and Functionality
 
 ### 1. Published Application Content
@@ -10,7 +22,7 @@ The Registry view displays a list of currently published application content in 
 
 ### 2. Configurations
 
-The Configurations view allows users to view and manage configurations for deployed application content. It provides a centralized location to inspect configuration settings, properties, and values. Users can modify configurations as needed and apply changes to the runtime environment.
+The Configurations view allows users to view configurations for deployed application content. It provides a centralized, read-only location to inspect every configuration setting, with its value in effect and its source. A value is changed where the container is started, by setting its environment variable.
 
 ### 3. Loggers Configurations
 

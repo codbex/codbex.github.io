@@ -2,6 +2,18 @@
 
 The "Problems" view in the Workbench provides a centralized location to monitor and address issues, errors, and warnings in your projects. This section provides an overview of the key features and actions available in the "Problems" view.
 
+## Find and fix an error
+
+<iframe width="100%" height="450" src="https://www.youtube.com/embed/LVqZah_1g0Q" frameborder="0" allowfullscreen></iframe>
+
+What happens when the code is wrong? Let's make a mistake in the `Hello World` Java service, find it, and fix it.
+
+1. Break the service on purpose: change the return type of the method from `String` to `int`, and save.
+1. The editor underlines the line that no longer fits, and the status bar at the bottom turns red, with the error from the server.
+1. Open the `Problems` view. It lists the error, with its file and its line. Double-click the problem to jump to that line.
+1. Put the return type back and save. Clear the old message from the status bar. The `Problems` view is empty again.
+1. The `Console` shows the server log, and the whole story: in red, the error as the compiler on the server reported it, and after the fix, the controller is registered again. The status bar is back to **Ready**.
+
 ## Key Features
 
 ### 1. **Issue Types**

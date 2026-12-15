@@ -4,6 +4,18 @@ Welcome to the "Workbench", your central hub for developing and managing project
 
 ![Workbench](../../images/tooling/workbench/workbench.png)
 
+## Find your way around the Workbench
+
+<iframe width="100%" height="450" src="https://www.youtube.com/embed/JS1r9KCccM8" frameborder="0" allowfullscreen></iframe>
+A short tour of the Workbench: where things are, and how to get them back. Nothing is changed on the way.
+
+1. **Perspectives.** On the left are the perspectives. Each one is a workplace for one kind of work: Git, databases, documents, processes, and more. Click one to switch. Click **Workbench** to come back.
+1. **The Projects view.** The Workbench is where you write code. The `Projects` view shows your workspace, with its projects, folders and files. The toolbar above it saves and publishes them.
+1. **Editors.** Double-click a file to open it in an editor. Each file gets its own tab, so you can keep several open and switch between them.
+1. **The views below the editor.** The `Console` shows the log. `Problems` lists the errors in your code. `Preview` shows the result of the file you select.
+1. **The Assistant.** On the right is the `Assistant`. Describe a change to the open Java file in plain language, and it proposes the code.
+1. **Everything else.** `Import`, `Search` and `Debugger` wait folded under the `Projects` view. The **Window** menu lists every perspective and every view, so whatever you close, you can open again.
+
 ## 1. [Projects](projects.md)
 
 The "Projects" area is where you manage your development projects. Create, import, and organize projects to structure your work efficiently.

@@ -55,6 +55,31 @@ Example `*.access` Configuration:
 }
 ```
 
+### Protect a URL with a role
+
+<iframe width="100%" height="450" src="https://www.youtube.com/embed/xrW1FDcYCl4" frameborder="0" allowfullscreen></iframe>
+
+Who may call your service? A Java controller, such as the one created from the **Hello World** template, is open to every signed-in user until you give it a rule. To protect it with a role:
+
+1. Add the `@Roles` annotation to the method, with the name of the role: `manager`. It needs one import, `org.eclipse.dirigible.sdk.security.Roles`. Then save, which publishes the file.
+
+    ```java
+    import org.eclipse.dirigible.sdk.security.Roles;
+
+    @Roles("manager")
+    @Get
+    public String greet() {
+        return "Hello World!";
+    }
+    ```
+
+1. A user who is signed in but is not a `manager`, for example `petar`, calls the service and is refused: `Forbidden`.
+1. A group of your identity provider is a role here. `ivan` is in the group `manager` in Keycloak, so when he signs in and calls the same address, he gets the answer. See [Keycloak Authentication](../../configurations/keycloak-auth.md).
+
+::: info
+A user with the `DEVELOPER` or `ADMINISTRATOR` role passes every `@Roles` check. The built-in `admin` user holds all the predefined roles, so it passes too: use real users to try the rule.
+:::
+
 ### Plugins for Authentication Service Providers
 
 The Security Engine supports plugins for popular authentication service providers, enabling seamless integration with identity and access management systems. Plugins are available for Keycloak, OAuth2, Azure AD, Google, and other providers.
