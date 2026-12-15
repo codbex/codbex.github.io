@@ -77,7 +77,7 @@ The **JavaScript Service** is published and available at the `http://localhost/s
 
 ### Create and publish a project from a template
 
-<!-- Video embed for this section goes here once the video is published. -->
+<iframe width="100%" height="450" src="https://www.youtube.com/embed/KCDH0ET3GfU" frameborder="0" allowfullscreen></iframe>
 
 Let's create a project from a template, publish it, and see it running. All of it in the browser.
 

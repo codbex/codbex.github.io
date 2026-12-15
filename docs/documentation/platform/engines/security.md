@@ -77,7 +77,7 @@ Who may call your service? A Java controller, such as the one created from the *
 1. A group of your identity provider is a role here. `ivan` is in the group `manager` in Keycloak, so when he signs in and calls the same address, he gets the answer. See [Keycloak Authentication](../../configurations/keycloak-auth.md).
 
 ::: info
-The built-in `admin` user, and users with the `DEVELOPER` or `ADMINISTRATOR` role, pass every role check, so use real users to try the rule.
+A user with the `DEVELOPER` or `ADMINISTRATOR` role passes every `@Roles` check. The built-in `admin` user holds all the predefined roles, so it passes too: use real users to try the rule.
 :::
 
 ### Plugins for Authentication Service Providers

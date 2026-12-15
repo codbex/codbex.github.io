@@ -6,7 +6,7 @@ Welcome to the "Workbench", your central hub for developing and managing project
 
 ## Find your way around the Workbench
 
-<!-- Video embed for this section goes here once the video is published. -->
+<iframe width="100%" height="450" src="https://www.youtube.com/embed/JS1r9KCccM8" frameborder="0" allowfullscreen></iframe>
 A short tour of the Workbench: where things are, and how to get them back. Nothing is changed on the way.
 
 1. **Perspectives.** On the left are the perspectives. Each one is a workplace for one kind of work: Git, databases, documents, processes, and more. Click one to switch. Click **Workbench** to come back.
