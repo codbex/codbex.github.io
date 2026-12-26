@@ -18,7 +18,7 @@ hero:
 
 [![Eclipse License](https://img.shields.io/badge/License-EPL%202.0-brightgreen.svg?style=for-the-badge)](https://github.com/codbex/codbex-kronos/blob/main/LICENSE)
 
-[![Maven Central](https://img.shields.io/maven-central/v/com.codbex.kronos/codbex-kronos-application.svg?style=for-the-badge)](https://central.sonatype.com/namespace/com.codbex.kronos)
+[![Release](https://img.shields.io/github/v/release/codbex/codbex-kronos?style=for-the-badge&label=release)](https://github.com/codbex/codbex-kronos/releases/latest)
 
 </div>
 
