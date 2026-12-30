@@ -810,6 +810,7 @@ export default defineConfig({
               ]
             },
             { text: 'Debugger', link: '/documentation/tooling/debugger/' },
+            { text: 'Claude Plugin', link: '/documentation/tooling/claude-plugin' },
             {
               text: 'Databases',
               link: '/documentation/tooling/databases/',
