@@ -13,7 +13,7 @@ hero:
       link: /products
     - theme: alt
       text: Try it Out
-      link: https://platform.eu1.codbex.com/
+      link: https://atlas.eu1.codbex.com/
 
 features:
   - title: Intent-Driven Development
