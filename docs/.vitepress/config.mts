@@ -99,6 +99,7 @@ export default defineConfig({
           items: [
             { text: 'Privacy Policy', link: '/legal/privacy-policy' },
             { text: 'Terms of Service', link: '/legal/terms-of-service' },
+            { text: 'Atlas Trial Terms', link: '/legal/atlas-trial' },
             { text: 'Code of Business Conduct', link: '/legal/code-of-conduct' },
             { text: 'e-Communication Policy', link: '/legal/e-communications-policy' },
             { text: 'Vendor Terms', link: '/legal/vendor-terms' },
